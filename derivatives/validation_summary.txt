@@ -1,0 +1,14 @@
+--- Validation Summary ---
+Total issues: 1312
+By severity:
+  ERROR: 504
+  WARNING: 752
+  INFO: 56
+By validator:
+  nwbinspector: 752
+  pynwb: 504
+  dandi: 56
+By standard:
+  N/A: 752
+  NWB: 504
+  DANDI-LAYOUT: 56
